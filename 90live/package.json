@@ -1,0 +1,17 @@
+{
+  "name": "90live",
+  "version": "2.0.0",
+  "description": "90Live - a minimalist football website: scores, standings, highlights, live streams you have permission to show, and user accounts.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.22.3",
+    "hls.js": "^1.7.4",
+    "mongodb": "^6.22.0"
+  }
+}

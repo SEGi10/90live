@@ -1,0 +1,14 @@
+{
+  "backgroundVideos": [
+  {"title": "90Live",
+    "url": "/media/loop.mp4"
+     },
+
+ { "title":"90live",
+  "url":"/media/loop2.mp4"}
+],
+
+
+
+  "music": [{"title":"chillbeat","url": "/media/music.mp3"}]
+}
